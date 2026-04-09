@@ -13,13 +13,15 @@ A collection of end-to-end machine learning projects spanning supervised learnin
 | 5 | [Neural Networks — Signal Quality Classification](05-neural-networks/) | Telecommunications | Feedforward NN, TensorFlow/Keras |
 | 6 | [NLP — Blog Author Attribute Classification](06-nlp-text-classification/) | Digital Content | Text Processing, TF-IDF, Multi-Label Classification |
 | 7 | [Capstone — Suspect Identification with Face Recognition](07-capstone-face-recognition/) | Computer Vision | CNN, MTCNN, Face Embeddings, OpenCV |
+| 8 | [Capstone — Pneumonia Detection from Chest X-Rays](08-capstone-pneumonia-detection/) | Medical Imaging | VGG-16, DenseNet, YOLOv8, MobileNet-UNet |
 
 ## Tech Stack
 
 - **Languages:** Python
 - **ML/DL:** scikit-learn, TensorFlow, Keras, XGBoost
 - **NLP:** NLTK, BeautifulSoup
-- **Computer Vision:** OpenCV, MTCNN, face_recognition
+- **Computer Vision:** OpenCV, MTCNN, face_recognition, YOLOv8
+- **Medical Imaging:** PyDICOM, MobileNet-UNet
 - **Data:** Pandas, NumPy
 - **Visualization:** Matplotlib, Seaborn
 
