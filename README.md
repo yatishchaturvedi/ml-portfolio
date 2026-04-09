@@ -31,4 +31,4 @@ These projects were completed as part of a structured machine learning program, 
 
 ## Author
 
-**Yatish Chaturvedi**
+**the-ml-monk**
